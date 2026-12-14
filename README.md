@@ -1,8 +1,10 @@
-# CPCC CS Hub
+# CPCC Computer Science Club Portal
 
-**The digital home for the CPCC Computer Science Club.**
+**Projects. People. Ideas. Technology.**
 
-CPCC CS Hub is a student-built platform designed to bring the club's community, projects, and activities together in one place. We want to make it easier for students to discover the club, meet other people who are into tech, share what they're building, and find ways to get involved.
+The digital platform for the CPCC Computer Science Club — bringing the club's community, projects, and activities together in one place.
+
+CPCC Computer Science Club Portal is a student-built platform designed to bring the club's community, projects, and activities together in one place. We want to make it easier for students to discover the club, meet other people who are into tech, share what they're building, and find ways to get involved.
 
 We're starting small, building the first version together, and leaving room for more club members to jump in as the project grows.
 
@@ -56,7 +58,7 @@ We'll build this in stages, keeping the first release focused and useful.
 - Member-only resources and announcements.
 - Better notifications and activity tracking.
 
-### Phase 3 — Grow the innovation hub
+### Phase 3 — Grow the platform
 
 - GitHub integration for project repositories and contributions.
 - Rich project demos, videos, and documentation.
