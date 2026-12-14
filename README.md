@@ -74,14 +74,55 @@ You don't need to be an expert to contribute. Whether you're into frontend, back
 
 As the club grows, project ownership and admin responsibilities should be transferable to future club leaders and contributors.
 
-## How to contribute
+## How we organize work
 
-We'd love to have more club members involved as the project takes shape.
+We're using **GitHub Issues** as our shared to-do list. We don't need a separate project-management tool or board right now. Each issue is one piece of work, such as a feature, bug, improvement, question, or idea.
 
-1. Check the open [issues](../../issues) to see what's being planned or worked on.
-2. Share an idea or report a problem by opening an issue.
-3. Fork the repository and create a branch for your changes.
-4. Open a pull request with a clear summary of what you changed.
+**New to GitHub? No problem.** You don't need to know everything to get started.
+
+### 1. Find something to work on
+
+- Open the repository's [Issues](../../issues) tab.
+- Choose **Open** to see tasks that still need work.
+- Open an issue and read its description. It explains what we're trying to do and what "done" should look like.
+- If something is unclear, ask a question in the issue's comments.
+
+### 2. Let the team know
+
+Before starting, leave a comment such as **"I'd like to work on this."** This helps everyone avoid working on the same task by accident. If you're not sure whether a task is right for you, ask — we can break it into smaller steps.
+
+### 3. Make your changes
+
+- Create a separate branch for your work. A branch is simply a safe place to make changes without editing `main` directly.
+- Make small, focused changes related to the issue.
+- Test your work and ask for help when you need it.
+- Don't commit passwords, API keys, or private student information.
+
+If you have write access to this repository, create your branch here. If you don't, you can fork the repository and open a pull request from your fork.
+
+### 4. Open a pull request
+
+A **pull request (PR)** is how you share your changes so someone else can review them before they're added to the project.
+
+- Open a pull request and explain what you changed.
+- Include the issue number in the PR description, for example: `Closes #6`.
+- Wait for feedback, make any requested updates, and get approval before merging.
+
+**Important:** Don't push directly to `main`. We use branches and pull requests so changes can be reviewed and the main version stays stable.
+
+### A few GitHub words, in plain English
+
+| Term | What it means |
+|---|---|
+| **Issue** | A task, bug, idea, or question we want to track. |
+| **Comment** | A message or question inside an issue or pull request. |
+| **Branch** | Your own workspace for making code changes safely. |
+| **Commit** | A saved set of changes. |
+| **Pull request (PR)** | A request to review and add your changes to the project. |
+| **Merge** | Adding approved changes to the main branch. |
+| **main** | The shared, stable version of the project. |
+
+You can learn GitHub as you go. Start with one small issue, ask questions, and build from there. We're here to learn together.
 
 For larger changes, let's discuss the idea in an issue first so we can keep the project aligned and avoid duplicated work.
 
