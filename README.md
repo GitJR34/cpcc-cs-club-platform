@@ -37,6 +37,15 @@ A private area for authorized club leaders and admins to manage the platform:
 
 The admin experience should be simple to use and secure. It should also make leadership handoff easy, so future club members can take over without having to rebuild everything.
 
+## Tech stack
+
+- Backend: Python + FastAPI
+- Database: SQLite (Python's built-in `sqlite3` module)
+- Frontend: React + TypeScript (Vite)
+- Hosting: Netlab VM, subject to approval
+
+Keep it simple. Add dependencies only when we need them. AI helps us plan, learn, build, and review; Quinton gets hands-on coding experience.
+
 ## Project roadmap
 
 We'll build this in stages, keeping the first release focused and useful.
@@ -105,7 +114,7 @@ If you have write access to this repository, create your branch here. If you don
 A **pull request (PR)** is how you share your changes so someone else can review them before they're added to the project.
 
 - Open a pull request and explain what you changed.
-- Include the issue number in the PR description, for example: `Closes #6`.
+- Include the issue number in the PR description, for example: `Closes #2`.
 - Wait for feedback, make any requested updates, and get approval before merging.
 
 **Important:** Don't push directly to `main`. We use branches and pull requests so changes can be reviewed and the main version stays stable.
@@ -130,7 +139,7 @@ For larger changes, let's discuss the idea in an issue first so we can keep the 
 
 **Current stage: Project setup and planning.**
 
-The repository is ready. The application architecture, design system, and technology stack will be agreed on before implementation so contributors can build on a clear foundation.
+The repository is ready. We are keeping the stack small and using four main issues to track the initial release.
 
 ## A few ground rules
 
@@ -142,6 +151,6 @@ The repository is ready. The application architecture, design system, and techno
 
 ## What's next?
 
-Our first step is to agree on the initial website structure, user roles, core data model, and visual direction. Then we'll turn that plan into small issues and start shipping the MVP.
+Follow the four main issues: [hosting approval](../../issues/1), [development setup](../../issues/2), [build the portal](../../issues/5), and [deployment](../../issues/4). Create new issues only for meaningful work that needs its own tracking.
 
 **Let's build something the CPCC tech community can be proud of.**
