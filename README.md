@@ -66,7 +66,7 @@ We'll build this in stages, keeping the first release focused and useful.
 
 ## Built by students, for students
 
-This project starts with two club members, Orlando and Quento, and is intended to become a collaborative effort across the Computer Science Club.
+This project starts with two club members, Orlando and Quinton Tapp, and is intended to become a collaborative effort across the Computer Science Club.
 
 You don't need to be an expert to contribute. Whether you're into frontend, backend, UI/UX, AI, data, cybersecurity, documentation, or testing, there's room to learn and make something useful together.
 
